@@ -1,32 +1,38 @@
 [
 	{
 		"name": "Dual-Stage Toxic Comment Detection System",
-		"description": "A dual-stage ML system for detecting and categorizing toxic comments using classical and deep models, with bias mitigation and fairness-aware tuning. Achieves high accuracy (F1 = 0.92) on a 2M+ dataset, with open-source code and strong real-world applicability.",
+		"description": "A two-stage classifier over 1.96M Jigsaw comments: a cheap binary model screens for toxicity, and only flagged comments reach a subtype model. Catches 82% of toxic comments at 0.52 F1 on the toxic class, with subgroup fairness reporting.",
 		"image": "/assets/images/projects/dual_stage_toxic_comment_detection.png",
 		"url": "https://github.com/chaitrasutari/dual-stage-toxic-comment-detection-system"
 	},
 	{
 		"name": "MediCareNet – Predictive Healthcare Insights using ML & MLOps",
-		"description": "MediCareNet is an end-to-end ML pipeline for predicting hospital readmissions from EHR data, using Truncated SVD and XGBoost, served via a real-time Flask API and fully containerized with Docker for scalable deployment.",
+		"description": "An end-to-end pipeline predicting 30-day hospital readmission from EHR data with TruncatedSVD and XGBoost, served through a Flask API in Docker. Experiments tracked with MLflow, data and models versioned with DVC.",
 		"image": "/assets/images/projects/MediCareNet.png",
-		"url": "https://dns.surf"
+		"url": "https://github.com/chaitrasutari/MediCareNet"
 	},
 	{
-		"name": "Ask My Resume - Streamlit RAG Application",
-		"description": "A mini project that lets you interact with your resume PDF using Retrieval-Augmented Generation (RAG) via LangChain.",
+		"name": "Ask My Resume – Streamlit RAG Application",
+		"description": "A RAG chat over any PDF, built with LangChain and FAISS. Follow-up questions are rewritten into standalone ones from the conversation so far, and every answer cites the page it came from.",
 		"image": "/assets/images/projects/AskMyResume.png",
 		"url": "https://github.com/chaitrasutari/ask-my-resume"
 	},
 	{
 		"name": "VisionIQ",
-		"description": "VisionIQ is a real-time object detection system built with fine-tuned transformer models, achieving 90%+ accuracy on live video feeds. It features a React dashboard for visual analytics, real-time inference via FastAPI using REST/WebSocket APIs.",
+		"description": "Real-time object detection streamed over a WebSocket to a React dashboard, with per-label counts, frame rate and latency percentiles. FastAPI backend with pluggable detectors: a Hugging Face transformer, or OpenCV motion detection when running offline.",
 		"image": "/assets/images/projects/VisionIQ.png",
 		"url": "https://github.com/chaitrasutari/VisionIQ"
 	},
 	{
 		"name": "SmartDocAI",
-		"description": "SmartDoc AI is a serverless NLP system for intelligent document summarization and Q&A, combining OCR (Textract, Tesseract), BERT fine-tuned on SQuAD2.0, and semantic search via Pinecone and MongoDB. Deployed with FastAPI and AWS Lambda, it enables scalable, real-time document understanding.",
+		"description": "Document summarization and question answering. Reads PDFs and scans through Textract or Tesseract, indexes them for semantic search in Pinecone, and answers with BERT fine-tuned on SQuAD 2.0, returning the page each answer came from. FastAPI, deployable to Lambda.",
 		"image": "/assets/images/projects/SmartDocAI.png",
 		"url": "https://github.com/chaitrasutari/SmartDocAI"
+	},
+	{
+		"name": "Virtual Screening for Aromatase Inhibitors",
+		"description": "A virtual high-throughput screening pipeline for breast cancer drug discovery: ChEMBL ingestion, RDKit fingerprints and an XGBoost activity model, with multi-core batch inference and input guardrails behind a Streamlit interface.",
+		"image": "/assets/images/projects/long.png",
+		"url": "https://github.com/chaitrasutari/vhts-aromatase"
 	}
 ]
